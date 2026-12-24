@@ -1,6 +1,6 @@
 # E-Commerce Web Scraping & Data Analytics
 
-**Trainee:** Ashawani Singh | **Duration:** 30 days | **Level:** Beginner  
+**Trainee:** Ashawani Singh   
 **Practice source:** https://books.toscrape.com/
 
 ## Overview
